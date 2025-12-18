@@ -1,0 +1,542 @@
+:root {
+  --main-font: "Arvo", serif;
+  --second-font: "Open Sans", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-auto-columns: 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "LEARN-MORE LEARN-MORE LEARN-MORE LEARN-MORE LEARN-MORE LEARN-MORE LEARN-MORE LEARN-MORE LEARN-MORE LEARN-MORE LEARN-MORE LEARN-MORE"
+    "IPHONE-6S IPHONE-6S IPHONE-6S IPHONE-6S IPHONE-6S IPHONE-6S Landing Landing Landing Landing Landing Landing"
+    "Keyboard Keyboard Keyboard Keyboard Keyboard Keyboard Games Games Games Games Games Games"
+    "IMAC-RETINA IMAC-RETINA IMAC-RETINA IMAC-RETINA IMAC-RETINA IMAC-RETINA Apple Apple Apple Apple Apple Apple"
+    "Twitter Twitter Twitter Twitter Twitter Twitter iCloud iCloud iCloud iCloud iCloud iCloud"
+    "BEST-CHOICE BEST-CHOICE BEST-CHOICE BEST-CHOICE BEST-CHOICE BEST-CHOICE iCloud iCloud iCloud iCloud iCloud iCloud"
+    " MuchBetter  MuchBetter  MuchBetter  MuchBetter  MuchBetter  MuchBetter  MuchBetter  MuchBetter  MuchBetter  MuchBetter  MuchBetter  MuchBetter"
+    "Radio Radio Radio Radio Radio Radio content-Radio content-Radio content-Radio content-Radio content-Radio content-Radio";
+}
+
+/* &Start css style of LEARN-MORE  */
+.LEARN-MORE {
+  grid-area: LEARN-MORE;
+  background-color: #f7f8f9;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 5px;
+}
+
+.LEARN-MORE h1 {
+  color: #333333;
+  padding: 20px 0px;
+  font-family: var(--main-font);
+  font-size: 32px;
+  line-height: 1.4em;
+  font-weight: 500;
+}
+.LEARN-MORE span {
+  width: 100%;
+
+  color: #9fa3a7;
+}
+.LEARN-MORE a {
+  color: #26b9c2;
+  width: 100%;
+}
+
+/* &End css style of LEARN-MORE  */
+
+/* &Start css style of IPHONE-6S  */
+.IPHONE-6S {
+  grid-area: IPHONE-6S;
+  background-color: #ffffff;
+  padding: 45px;
+}
+.IPHONE-6S h3 {
+  padding: 15px 0px;
+  color: #333333;
+  font-family: var(--main-font);
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 400;
+}
+.IPHONE-6S span {
+  color: #9fa3a7;
+}
+.IPHONE-6S p {
+  color: #9fa3a7;
+  font-family: var(--second-font);
+  line-height: 25px;
+  font-size: 14px;
+}
+
+/* &End css style of IPHONE-6S  */
+/* &Start css style of Landing  */
+.Landing {
+  grid-area: Landing;
+  background-color: #ffffff;
+  padding-top: 45px;
+  padding-right: 20px;
+}
+.Landing img {
+  width: 100%;
+  display: block;
+}
+/* &Endcss style of Landing  */
+/* &Start css style of Keyboard  */
+.Keyboard {
+  grid-area: Keyboard;
+  background-color: #f05638;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  text-align: center;
+  padding: 45px 10px;
+}
+.Keyboard img {
+  width: 100%;
+  display: block;
+}
+.Keyboard h3 {
+  width: 95%;
+  color: white;
+  padding: 20px 0px;
+  font-size: 22px;
+  line-height: 32px;
+  font-family: var(--main-font);
+  font-weight: bold;
+}
+.Keyboard a {
+  color: #ffc80d;
+
+  margin-top: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+/* &End css style of Keyboard  */
+/* &start css style of Games  */
+.Games {
+  grid-area: Games;
+  background-color: #f7f8f9;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  text-align: center;
+  padding: 45px 0px;
+}
+.Games img {
+  width: 95%;
+  display: block;
+}
+.Games h3 {
+  width: 100%;
+  padding: 30px 0px;
+  color: #333333;
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 400;
+  font-family: var(--main-font);
+}
+.Games a {
+  color: #26b9c2;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+/* &End css style of Games  */
+
+/* &Start css style of IMAC-RETINA */
+
+.IMAC-RETINA {
+  grid-area: IMAC-RETINA;
+  background-color: #ffffff;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: start;
+  padding: 45px 0px 50px 40px;
+  position: relative;
+  overflow: hidden;
+}
+.IMAC-RETINA img {
+  width: 100%;
+  display: block;
+}
+
+.IMAC-RETINA .IMAC-RETINA-image {
+  width: 190%;
+  display: block;
+  position: absolute;
+  top: 53.5%;
+  right: 40px;
+}
+
+.IMAC-RETINA h3 {
+  width: 100%;
+  padding: 10px 0px;
+  color: #333333;
+  font-family: var(--main-font);
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 400;
+}
+.IMAC-RETINA span {
+  width: 100%;
+  color: #9fa3a7;
+  margin-top: 10px;
+}
+/* &End css style of IMAC-RETINA */
+
+/* &Start css style of Apple*/
+
+.Apple {
+  grid-area: Apple;
+  background-color: #ffffff;
+}
+.Apple p {
+  padding: 50px 0px 50px 20px;
+  color: #b2b5b9;
+  line-height: 26px;
+  font-family: var(--second-font);
+}
+.Apple a {
+  display: block;
+  color: #26b9c2;
+  padding: 0px 0px 50px 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+/* &End css style of Apple*/
+/* &Start css style of Twitter*/
+.Twitter {
+  grid-area: Twitter;
+  background-color: #39d5f4;
+  height: 400px;
+  display: flex;
+  flex-flow: column;
+  text-align: center;
+  justify-content: center;
+}
+.Twitter .Twitter-style {
+  width: 240px;
+  height: 240px;
+  background-color: #35cfec;
+  border-radius: 50%;
+  margin: auto;
+}
+.Twitter .Twitter-style img {
+  padding: 30px 0px;
+  width: 20%;
+}
+.Twitter .Twitter-style h3 {
+  color: white;
+  font-family: var(--main-font);
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 400;
+}
+
+/* &End css style of Twitter*/
+
+/* &Start css style of BEST-CHOICE*/
+.BEST-CHOICE {
+  height: 350px;
+  grid-area: BEST-CHOICE;
+  background-color: #93b6b7;
+  position: relative;
+  display: flex;
+  flex-flow: column;
+  text-align: center;
+  justify-content: center;
+  z-index: 1;
+}
+.BEST-CHOICE .best {
+  width: 120px;
+  height: 20px;
+  position: absolute;
+  top: 15px;
+  left: 30px;
+  border: 1 solid;
+  border-radius: 5px;
+  background-color: #fa684f;
+  color: white;
+  font-size: 8px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.BEST-CHOICE img {
+  width: 100%;
+  position: absolute;
+  top: 74%;
+  right: 30px;
+  z-index: 5;
+}
+.BEST-CHOICE .ux {
+  width: 85%;
+ z-index: 2;
+  position: absolute;
+  top: 71%;
+  left: 20px;
+}
+.BEST-CHOICE h3 {
+  position: absolute;
+  text-align: center;
+  color: white;
+  top: 120px;
+  left: 30px;
+  font-family: var(--main-font);
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 400;
+}
+/* End css style of BEST-CHOICE/
+/* &Start css style of iCloud*/
+.iCloud {
+  grid-area: iCloud;
+  background-color: #8f76bc;
+  overflow: hidden;
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+}
+.iCloud .text-img-meet {
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-items: center;
+  margin: 30px 0px;
+  width: 340px;
+  height: 340px;
+  background-color: #8266b1;
+  border-radius: 50%;
+  color: white;
+}
+.text-img-meet .text {
+  width: 80px;
+  height: 20px;
+  background-color: #8b72b7;
+  border-radius: 60px;
+  padding: 2px 13px 1px 15px;
+  text-align: end;
+  font-size: 10px;
+  line-height: 23px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  margin-top: 30px;
+  background-image: url(../Imeges/5bc2f42d5a5ed9663e707e7d_Shape.png);
+  background-repeat: no-repeat;
+  background-position: 11px 50%;
+  background-size: 12px;
+}
+.text-img-meet img {
+  width: 60%;
+  display: block;
+  margin: 20px auto;
+}
+
+.iCloud .meet {
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  font-family: var(--second-font);
+}
+
+.iCloud .caption {
+  color: white;
+  padding: 10px 0px;
+  text-align: center;
+  line-height: 26px;
+  font-family: var(--second-font);
+  font-size: 14px;
+}
+.iCloud h2 {
+  color: white;
+  font-size: 32px;
+  line-height: 36px;
+  font-family: var(--main-font);
+  font-weight: bold;
+}
+.iCloud a {
+  background-color: #ffc80d;
+  color: black;
+  padding: 15px 20px;
+  border: 2px solid #ffc80d;
+  border-radius: 40px;
+  text-decoration: none;
+  margin-bottom: 50px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+/* &End css style of iCloud */
+/* &Start css style of MuchBetter */
+.MuchBetter {
+  grid-area: MuchBetter;
+  background-color: #f7f8f9;
+  text-align: center;
+  padding: 50px;
+}
+.MuchBetter h3 {
+  padding-top: 10px;
+  color: #333333;
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 400;
+  font-family: var(--main-font);
+}
+.MuchBetter span {
+  color: white;
+  padding: 5px 10px;
+  background-color: #7bc424;
+  border-radius: 8px;
+  font-size: 8px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* &End css style of MuchBetter*/
+/* &Start css style of Radio */
+.Radio {
+  grid-area: Radio;
+  background-color: #212121;
+}
+.Radio img {
+  width: 100%;
+}
+/* &End css style of Radio*/
+/* &Start css style of content-Radio */
+.content-Radio {
+  grid-area: content-Radio;
+  background-color: #212121;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.content-Radio h3 {
+  color: white;
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 400;
+  font-family: var(--main-font);
+}
+/* &End css style of content-Radio*/
+
+
+@media screen and (min-width: 1024px) {
+  .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-auto-columns: 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "IPHONE-6S IPHONE-6S IPHONE-6S Landing Landing Landing LEARN-MORE LEARN-MORE LEARN-MORE LEARN-MORE LEARN-MORE LEARN-MORE"
+      "Keyboard Keyboard Keyboard IMAC-RETINA IMAC-RETINA IMAC-RETINA Apple Apple Apple iCloud iCloud iCloud"
+      "Games Games Games BEST-CHOICE BEST-CHOICE BEST-CHOICE BEST-CHOICE BEST-CHOICE BEST-CHOICE iCloud iCloud iCloud"
+      "Twitter Twitter Twitter MuchBetter MuchBetter MuchBetter Radio Radio Radio content-Radio content-Radio content-Radio";
+  }
+
+  .IPHONE-6S {
+    grid-area: IPHONE-6S;
+  }
+
+  .Landing {
+    grid-area: Landing;
+  }
+
+  .Keyboard {
+    grid-area: Keyboard;
+  }
+
+  .IMAC-RETINA {
+    grid-area: IMAC-RETINA;
+  }
+
+  .LEARN-MORE {
+    grid-area: LEARN-MORE;
+  }
+
+  .LEARN-MORE {
+    display: flex;
+    flex-flow: column wrap;
+  }
+
+  .Apple {
+    grid-area: Apple;
+  }
+
+  .iCloud {
+    grid-area: iCloud;
+  }
+
+  .Games {
+    grid-area: Games;
+  }
+
+  .BEST-CHOICE {
+    grid-area: BEST-CHOICE;
+  }
+  .BEST-CHOICE img {
+    width: 76%;
+    position: absolute;
+    top: 60%;
+    right: 150px;
+  }
+  .BEST-CHOICE {
+    height: 500px;
+  }
+
+  .BEST-CHOICE h3 {
+    text-align: center;
+    width: 100%;
+  }
+
+
+  .BEST-CHOICE .ux {
+  width: 70%;
+ z-index: 2;
+  position: absolute;
+  top: 54%;
+  left: 100px;
+}
+
+
+}
+
+.Twitter {
+  grid-area: Twitter;
+}
+
+.MuchBetter {
+  grid-area: MuchBetter;
+}
+
